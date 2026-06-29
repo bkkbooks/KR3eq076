@@ -1,0 +1,663 @@
+canonical_identifier: bkk:krp/KR3eq076/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq076/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金臺醫案
+  identifiers:
+    krp: KR3eq076
+  tags:
+    kr-categories: KR3eq
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq076.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq076_000-jc.yaml, hash: 'sha256:bbc2beaac4630252c1a86741025800c6f09f0cc1f28199462b9eb4d203f522d5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq076_000-jc.markers.yaml, hash: 'sha256:3ebce919cb95f4f4873f38a0e305bfde4c977039fdd2b8546f489c1cce1ab27c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 471
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d3.h1s1
+    span:
+    - front
+    - 471
+    - 764
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 20474
+  label: 醫貴讀書擇善
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d8
+    span:
+    - body
+    - 276
+    - 494
+  label: 古四大家方書
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d9
+    span:
+    - body
+    - 494
+    - 565
+  label: 十二經絡三陰三陽
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d10
+    span:
+    - body
+    - 565
+    - 867
+  label: 傷寒從三陽而入
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d11
+    span:
+    - body
+    - 867
+    - 1154
+  label: 看名家書又當知所折衷
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d12
+    span:
+    - body
+    - 1154
+    - 1425
+  label: 明朝二大家方書
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d13
+    span:
+    - body
+    - 1425
+    - 3910
+  label: 本朝五大家方書
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d14
+    span:
+    - body
+    - 3910
+    - 4770
+  label: 論脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d15
+    span:
+    - body
+    - 4770
+    - 5096
+  label: 診脈法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d16
+    span:
+    - body
+    - 5096
+    - 5173
+  label: 重輕審察
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d17
+    span:
+    - body
+    - 5173
+    - 5337
+  label: 脈分四時六氣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d18
+    span:
+    - body
+    - 5337
+    - 5356
+  label: 脈分五臟
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d19
+    span:
+    - body
+    - 5356
+    - 5566
+  label: 五藏平脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d20
+    span:
+    - body
+    - 5566
+    - 5636
+  label: 反關脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d21
+    span:
+    - body
+    - 5636
+    - 5810
+  label: 衝陽太谿太衝
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d22
+    span:
+    - body
+    - 5810
+    - 6188
+  label: 脈有不可言傳之說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d23
+    span:
+    - body
+    - 6188
+    - 6367
+  label: 因形氣以定診之說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d24
+    span:
+    - body
+    - 6367
+    - 6489
+  label: 診貴提綱之說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d25
+    span:
+    - body
+    - 6489
+    - 6769
+  label: 脈有相似宜辨
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d26
+    span:
+    - body
+    - 6769
+    - 6927
+  label: 脈有相反宜參
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d27
+    span:
+    - body
+    - 6927
+    - 6990
+  label: 脈無根有兩說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d28
+    span:
+    - body
+    - 6990
+    - 7195
+  label: 女人脈法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d29
+    span:
+    - body
+    - 7195
+    - 7440
+  label: 小兒脈法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d30
+    span:
+    - body
+    - 7440
+    - 7694
+  label: 七診
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d31
+    span:
+    - body
+    - 7694
+    - 8078
+  label: 必先問明然後診脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d32
+    span:
+    - body
+    - 8078
+    - 8193
+  label: 持脈有道
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d33
+    span:
+    - body
+    - 8193
+    - 8411
+  label: 脈以胃氣為主
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d34
+    span:
+    - body
+    - 8411
+    - 8536
+  label: 氣口獨為五藏主
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d35
+    span:
+    - body
+    - 8536
+    - 8710
+  label: 醫中體用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d36
+    span:
+    - body
+    - 8710
+    - 8907
+  label: 醫中綱領
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d37
+    span:
+    - body
+    - 8907
+    - 9247
+  label: 陰陽
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d38
+    span:
+    - body
+    - 9247
+    - 9365
+  label: 寒熱表裡虛實
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d39
+    span:
+    - body
+    - 9365
+    - 9916
+  label: 寒熱真假
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d40
+    span:
+    - body
+    - 9916
+    - 10140
+  label: 舌胎
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d41
+    span:
+    - body
+    - 10140
+    - 10576
+  label: 先後二天
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d42
+    span:
+    - body
+    - 10576
+    - 11137
+  label: 虛癆並陰虛
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d43
+    span:
+    - body
+    - 11137
+    - 11732
+  label: 血脫益氣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d44
+    span:
+    - body
+    - 11732
+    - 11886
+  label: 氣血難易
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d45
+    span:
+    - body
+    - 11886
+    - 12235
+  label: 中風閉證脫證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d46
+    span:
+    - body
+    - 12235
+    - 12938
+  label: 治法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d47
+    span:
+    - body
+    - 12938
+    - 13524
+  label: 治病必求其本
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d48
+    span:
+    - body
+    - 13524
+    - 13739
+  label: 探病法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d49
+    span:
+    - body
+    - 13739
+    - 13981
+  label: 用大寒大熱藥要有憑據不可意度
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d50
+    span:
+    - body
+    - 13981
+    - 14106
+  label: 用藥貴勇敢
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d51
+    span:
+    - body
+    - 14106
+    - 14195
+  label: 瀉火只去七分
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d52
+    span:
+    - body
+    - 14195
+    - 14352
+  label: 金石春房之藥斷不可服
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d53
+    span:
+    - body
+    - 14352
+    - 14486
+  label: 醫貴虛心
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d54
+    span:
+    - body
+    - 14486
+    - 14576
+  label: 醫知進退
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d55
+    span:
+    - body
+    - 14576
+    - 14684
+  label: 丸藥不可概以治病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d56
+    span:
+    - body
+    - 14684
+    - 14916
+  label: 方貴簡淨
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d57
+    span:
+    - body
+    - 14916
+    - 15063
+  label: 藥察氣味
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d58
+    span:
+    - body
+    - 15063
+    - 15461
+  label: 治病有難易遲速
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d59
+    span:
+    - body
+    - 15461
+    - 15639
+  label: 醫有理意
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d60
+    span:
+    - body
+    - 15639
+    - 15756
+  label: 醫貴天資學力
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d61
+    span:
+    - body
+    - 15756
+    - 16305
+  label: 治有層次法律
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d62
+    span:
+    - body
+    - 16305
+    - 16578
+  label: 揀藥宜用戥稱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d63
+    span:
+    - body
+    - 16578
+    - 16924
+  label: 醫當論其平日時醫不可為訓
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d64
+    span:
+    - body
+    - 16924
+    - 18213
+  label: 張景岳論時醫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d65
+    span:
+    - body
+    - 18213
+    - 18462
+  label: 時醫嘆
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d66
+    span:
+    - body
+    - 18462
+    - 19069
+  label: 附制熟地法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d67
+    span:
+    - body
+    - 19069
+    - 19991
+  label: 附新定補陰龜麋二仙膏
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq076_jc_000-d4d68
+    span:
+    - body
+    - 19991
+    - 20474
+  label: 附熬膏法
+  type: section
+  level: 2
+hash: sha256:22ea5c1c80a559c1e79bee39bacd4a546dfe03fc53e711e72f1789f0766ef260
