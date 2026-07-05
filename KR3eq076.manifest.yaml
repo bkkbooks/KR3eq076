@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq076_000.yaml, hash: 'sha256:b300f99f413bcdafde581f348c42ebc479286151de19cd36950266a3a0083dbb'}
+  - {seq: 0, filename: KR3eq076_000.yaml, hash: 'sha256:bbc2beaac4630252c1a86741025800c6f09f0cc1f28199462b9eb4d203f522d5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq076_000.markers.yaml, hash: 'sha256:de4281be0866ea7574877a136476169fde9bd8dd44f2ba13110401fa7ef7936b'}
+  - {seq: 0, role: markers, filename: assets/KR3eq076_000.markers.yaml, hash: 'sha256:6f3b2d9b11d3f64588feadd91c3fa5b26b511262f5f14e58711f23e8cb5e9a4f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -660,7 +660,4 @@ table_of_contents:
   label: 附熬膏法
   type: section
   level: 2
-hash: sha256:4daaf1886d8e46ca243d487862c82f138dd641282d64f7dce6cdf2a791c3c1fd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:369ea61b00f6babbbf56eb1975928860e9225f4d0641fd30be594e75e8938c30
