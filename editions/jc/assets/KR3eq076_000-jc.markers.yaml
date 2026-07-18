@@ -6564,6 +6564,7 @@ markers:
   - {type: punctuation, offset: 17741, content: ，, id: KR3eq076_jc_000-bkkpn3189}
   - {type: 'tls:seg', offset: 17741, content: '', id: KR3eq076_jc_000-d4.d64.p16s10}
   - {type: punctuation, offset: 17743, content: (, id: KR3eq076_jc_000-bkkpn3190}
+  - {type: voice, offset: 17743, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 17744, content: ), id: KR3eq076_jc_000-bkkpn3191}
   - {type: punctuation, offset: 17745, content: 、, id: KR3eq076_jc_000-bkkpn3192}
   - {type: 'tls:seg', offset: 17745, content: '', id: KR3eq076_jc_000-d4.d64.p16s11}
@@ -7471,14 +7472,17 @@ markers:
   - {type: xml-element, offset: 20417, content: '', id: KR3eq076_jc_000-d4.d68p12, name: p, role: open, attrs: {'xml:id': KR3eq076_jc_000-d4.d68p12}}
   - {type: 'tls:seg', offset: 20417, content: '', id: KR3eq076_jc_000-d4.d68.p12s1}
   - {type: punctuation, offset: 20419, content: (, id: KR3eq076_jc_000-bkkpn3613}
+  - {type: voice, offset: 20419, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 20420, content: ), id: KR3eq076_jc_000-bkkpn3614}
   - {type: punctuation, offset: 20422, content: ，, id: KR3eq076_jc_000-bkkpn3615}
   - {type: 'tls:seg', offset: 20422, content: '', id: KR3eq076_jc_000-d4.d68.p12s2}
   - {type: punctuation, offset: 20424, content: (, id: KR3eq076_jc_000-bkkpn3616}
+  - {type: voice, offset: 20424, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 20425, content: ), id: KR3eq076_jc_000-bkkpn3617}
   - {type: punctuation, offset: 20427, content: ，, id: KR3eq076_jc_000-bkkpn3618}
   - {type: 'tls:seg', offset: 20427, content: '', id: KR3eq076_jc_000-d4.d68.p12s3}
   - {type: punctuation, offset: 20429, content: (, id: KR3eq076_jc_000-bkkpn3619}
+  - {type: voice, offset: 20429, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 20430, content: ), id: KR3eq076_jc_000-bkkpn3620}
   - {type: punctuation, offset: 20432, content: ，, id: KR3eq076_jc_000-bkkpn3621}
   - {type: 'tls:seg', offset: 20432, content: '', id: KR3eq076_jc_000-d4.d68.p12s4}
@@ -7507,4 +7511,4 @@ markers:
   - {type: punctuation, offset: 20474, content: 。, id: KR3eq076_jc_000-bkkpn3630}
   - {type: xml-element, offset: 20474, content: '', id: KR3eq076_jc_000-d4.d68p16_end, name: p, role: close, attrs: {'xml:id': KR3eq076_jc_000-d4.d68p16}}
   back: []
-hash: sha256:3ebce919cb95f4f4873f38a0e305bfde4c977039fdd2b8546f489c1cce1ab27c
+hash: sha256:baff134f97f9bca853264e41c3b5ec46c695ddb4648923c6edc4b9cc8a52251f

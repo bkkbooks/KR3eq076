@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eq076_000-jc.yaml, hash: 'sha256:bbc2beaac4630252c1a86741025800c6f09f0cc1f28199462b9eb4d203f522d5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq076_000-jc.markers.yaml, hash: 'sha256:3ebce919cb95f4f4873f38a0e305bfde4c977039fdd2b8546f489c1cce1ab27c'}
+  - {seq: 0, role: markers, filename: assets/KR3eq076_000-jc.markers.yaml, hash: 'sha256:baff134f97f9bca853264e41c3b5ec46c695ddb4648923c6edc4b9cc8a52251f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -660,4 +660,4 @@ table_of_contents:
   label: 附熬膏法
   type: section
   level: 2
-hash: sha256:22ea5c1c80a559c1e79bee39bacd4a546dfe03fc53e711e72f1789f0766ef260
+hash: sha256:770cb4960ff1ad60ff7c8ab8b0a67f3592889d595f49a1b30bd8d45a334a5980

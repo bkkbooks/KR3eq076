@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eq076_000.yaml, hash: 'sha256:06a9ebcf69f0bff64a16a3f2cc4cb87ccb1ea86c20c7ca21222212494458738d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq076_000.markers.yaml, hash: 'sha256:991323a58d990085401901adf6581c918e37da48e973e9b1391839b35be3261a'}
+  - {seq: 0, role: markers, filename: assets/KR3eq076_000.markers.yaml, hash: 'sha256:d889136090d7c71265b15ffdb2308fece7099bb29d9ea75486bb48402445f749'}
 table_of_contents:
 - ref:
     seq: 0
@@ -660,7 +660,7 @@ table_of_contents:
   label: 附熬膏法
   type: section
   level: 2
-hash: sha256:ea35e5ac11799cd328c21b0ac96dc22e145b0ad5bf4661cd3267de6c393236d0
+hash: sha256:64fcbcba1675f61562d2c80c012f4892e1e106bb4d3fd57419e1ce0eebce0337
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
